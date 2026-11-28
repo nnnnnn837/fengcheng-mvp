@@ -1,0 +1,11 @@
+{
+  "name": "風城小電員 MVP",
+  "short_name": "小電員",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#e7e9e3",
+  "theme_color": "#e7e9e3",
+  "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]
+}
